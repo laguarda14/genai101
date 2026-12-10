@@ -55,8 +55,7 @@ The exercises live in `hands-on/`, a submodule pointing to [sebranchett/gen-ai4r
 ## Building the slides locally
 
 ```bash
-npx @marp-team/marp-cli@latest --input-dir slides \
-  --output build --pdf --html --allow-local-files
+npx @marp-team/marp-cli@latest --input-dir slides --output build --pdf --html --allow-local-files
 ```
 
 Or open the folder in VS Code with the Marp extension for a live preview.
