@@ -1,0 +1,3 @@
+[submodule "hands-on"]
+	path = hands-on
+	url = https://github.com/sebranchett/gen-ai4research-software-ex2.git
