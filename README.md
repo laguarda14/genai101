@@ -2,17 +2,18 @@
 
 Slides and hands-on material for a half-day workshop on using generative AI tools to write research code faster, without giving up correctness, understanding or reproducibility.
 
-**Audience:** PhD students and scientific staff.
-**Format:** talks, live demos and hands-on exercises in pairs.
-**Tools:** tool-agnostic. Use the cloud AI assistant of your choice, no local models needed.
+- **Audience:** PhD students and scientific staff.
+- **Format:** talks, live demos and hands-on exercises in pairs.
+- **Tools:** tool-agnostic. Use the cloud AI assistant of your choice, no local models needed.
+- **Instructors:** Susan Branchett and Luis Laguarda (TU Delft)
 
 ## Slides
 
-| File | Topic | Presenter |
+| File in `slides/` | Topic | Presenter |
 |------|-------|-----------|
-| `slides/01_ai-coding.md` | How AI writes code, asking well, from quick code to reliable code | Luis Laguarda |
-| `slides/02_risks.md` | Risks and responsible use | Susan Branchett |
-| `slides/03_learning.md` | AI and learning | Susan Branchett |
+| `01_ai-coding.md` | How AI writes code, asking well, from quick to reliable code | Luis Laguarda |
+| `02_risks.md` | Risks and responsible use | Susan Branchett |
+| `03_learning.md` | AI and learning | Susan Branchett |
 
 The slides are written in [Marp](https://marp.app/) and built to PDF automatically by GitHub Actions on every push.
 
@@ -66,6 +67,6 @@ Slides are licensed under [CC BY 4.0](LICENSE). The hands-on material has its ow
 
 This workshop draws on the following sources:
 
-- Addy Osmani, *Beyond Vibe Coding: From Coder to AI-Era Developer*. O'Reilly Media, 2025. ISBN 979-8-3416-3475-6.
+- Addy Osmani, *Beyond Vibe Coding: From Coder to AI-Era Developer*. O'Reilly Media, 2025.
 - Matt Pocock, AI coding workshops, AI Hero. <https://www.aihero.dev/>
 - CodeRefinery, *Coding with AI* (lesson). <https://coderefinery.github.io/coding-with-ai/>
