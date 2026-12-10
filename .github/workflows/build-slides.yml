@@ -1,0 +1,44 @@
+name: Build slides
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build PDFs with Marp
+        run: |
+          npx --yes @marp-team/marp-cli@latest \
+            --input-dir slides --output build \
+            --pdf --html --allow-local-files
+
+      - name: Merge into one PDF
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          pdfunite build/0*.pdf build/genai101.pdf
+
+      - name: Upload PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: slides-pdf
+          path: build/*.pdf
+
+      - name: Attach to release (tags only)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/*.pdf

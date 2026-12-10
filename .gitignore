@@ -1,5 +1,6 @@
 # built slides (CI produces these)
 *.pdf
+build/
 
 # OS / editor clutter
 .DS_Store
