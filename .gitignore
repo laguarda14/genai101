@@ -1,0 +1,8 @@
+# built slides (CI produces these)
+*.pdf
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
